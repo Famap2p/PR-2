@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Программа сериалов</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-design="terminal" data-work="07">
+<main>
+  <header class="mast"><h1>Программа сериалов</h1></header><div class="content">
+<form id="search-form">
+    <label for="query">Название сериала</label>
+    <div class="row"><input id="query" required placeholder="Например, office"><button type="submit">Найти</button></div>
+  </form>
+  <section class="panel">
+    <h2>История поиска</h2><div id="history" class="row"></div>
+    <button id="clear" class="secondary" type="button">Очистить историю</button>
+  </section>
+  <p id="status" role="status" class="muted"></p><p id="error" role="alert" class="error"></p>
+  <div id="results" class="grid"></div>
+</div></main>
+</body>
+</html>
